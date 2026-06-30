@@ -1,0 +1,9 @@
+Sales Summary
+----------------------------
+ Total Sales: $772,666.35
+
+ Details:
+  store-east.txt: $73,218.10
+  store-north.txt: $482,915.50
+  store-south.txt: $215,430.75
+  store-west.txt: $1,102.00

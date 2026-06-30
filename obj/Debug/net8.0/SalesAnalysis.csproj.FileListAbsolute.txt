@@ -1,0 +1,14 @@
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\bin\Debug\net8.0\SalesAnalysis.exe
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\bin\Debug\net8.0\SalesAnalysis.deps.json
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\bin\Debug\net8.0\SalesAnalysis.runtimeconfig.json
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\bin\Debug\net8.0\SalesAnalysis.dll
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\bin\Debug\net8.0\SalesAnalysis.pdb
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\SalesAnalysis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\SalesAnalysis.AssemblyInfoInputs.cache
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\SalesAnalysis.AssemblyInfo.cs
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\SalesAnalysis.csproj.CoreCompileInputs.cache
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\SalesAnalysis.dll
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\refint\SalesAnalysis.dll
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\SalesAnalysis.pdb
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\SalesAnalysis.genruntimeconfig.cache
+C:\Users\rapha\Documents\BYU_Projects\W01-DotNetApplications\SalesAnalysis\obj\Debug\net8.0\ref\SalesAnalysis.dll
